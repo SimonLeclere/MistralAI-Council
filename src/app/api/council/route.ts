@@ -31,7 +31,7 @@ export async function POST(request: Request) {
     `;
 
     const chatResponse = await client.chat.complete({
-      model: 'deepseek-v4-1-flash-1017',
+      model: 'mistral-large-latest',
       messages: [{ role: 'user', content: prompt }],
       responseFormat: { type: 'json_object' },
     });
