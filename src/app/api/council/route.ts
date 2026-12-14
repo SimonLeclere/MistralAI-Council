@@ -31,7 +31,7 @@ export async function POST(request: Request) {
     `;
 
     const chatResponse = await client.chat.complete({
-      model: 'mistral-large-latest',
+      model: 'mistral-small-latest',
       messages: [{ role: 'user', content: prompt }],
       responseFormat: { type: 'json_object' },
     });
